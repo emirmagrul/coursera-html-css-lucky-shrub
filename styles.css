@@ -1,3 +1,10 @@
+/*1. Genel Stiller ve Reset*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
 body {
     font-family: 'Roboto', sans-serif;
     background-color: #F5F5DC;
@@ -17,12 +24,24 @@ h2 {
     color: #1B5E20;
 }
 
+/*2. Ana Layout Bileşenleri (Header, Nav, Footer)*/
 header > img {
     max-width: 200px;
     height: auto;
     display: block;
     margin-left: auto;
     margin-right: auto;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+    padding-bottom: 2rem;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 1rem;
 }
 
 nav a {
@@ -36,48 +55,8 @@ nav a:hover {
     color: #FF8C00;
 }
 
-nav ul {
-    list-style: none;
-    text-align: center;
-}
-
-nav li {
-    display: inline-block;
-    margin: 0 1rem;
-}
-
-section {
-    display: flex;
-}
-
-article {
-    flex: 1;
-    min-width: 300px;
-    padding: 1.5rem;
-    border-radius: 10px;
-    background-color: #E8F5E9;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-}
-
-article img {
-    max-width: 100%;
-    height: 200px; 
-    object-fit: cover;
-    border-radius: 8px;
-    margin-top: auto;
-}
-
-section:first-of-type article img {
-    height: 350px;
-    object-position: center;
-}
-
 footer {
     display: flex;
-    color: #F5F5DC;
     padding: 1rem;
     border-radius: 8px;
     margin-top: 2rem;
@@ -91,4 +70,67 @@ footer div {
 footer img {
     max-width: 60px;
     height: auto;
+}
+
+/*3. Genel Bileşenler (Components)*/
+
+/* --- Kart Bileşeni --- */
+.card {
+    flex: 1 1 300px;
+    padding: 1.5rem;
+    border-radius: 10px;
+    background-color: #E8F5E9;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.card img {
+    max-width: 100%;
+    height: 200px; 
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.card p {
+    margin-top: auto;
+    text-align: left;
+}
+
+/*4. Sayfa Özelinde Stiller ve Layout'lar*/
+
+/* --- Genel Giriş ve Grid Bölümleri --- */
+.intro-banner, 
+.services-intro {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 1rem 0;
+    margin-bottom: 2rem;
+}
+
+.info-cards,
+.services-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: center;
+}
+
+/* --- Homepage (`index.html`) Özel Stiller --- */
+.intro-banner .card img {
+    height: 550px;
+    object-position: center;
+}
+
+/* --- Services Page (`services.html`) Özel Stiller --- */
+.services-grid .card {
+    max-width: 450px;
+}
+
+.services-grid .card img {
+    height: 220px;
 }
