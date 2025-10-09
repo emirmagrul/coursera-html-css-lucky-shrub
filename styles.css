@@ -88,7 +88,7 @@ footer img {
 
 .card img {
     max-width: 100%;
-    height: 200px; 
+    height: 200px;
     object-fit: cover;
     border-radius: 8px;
     margin-top: 1rem;
@@ -100,11 +100,11 @@ footer img {
     text-align: left;
 }
 
+
 /*4. Sayfa Özelinde Stiller ve Layout'lar*/
 
-/* --- Genel Giriş ve Grid Bölümleri --- */
-.intro-banner, 
-.services-intro {
+.services-intro,
+.about-intro {
     display: flex;
     justify-content: center;
     text-align: center;
@@ -112,25 +112,41 @@ footer img {
     margin-bottom: 2rem;
 }
 
-.info-cards,
-.services-grid {
+/* --- Kart Gridleri (Services & About Us) --- */
+.services-grid,
+.team-grid {
     display: flex;
     flex-wrap: wrap;
     gap: 2rem;
     justify-content: center;
+    max-width: 950px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-/* --- Homepage (`index.html`) Özel Stiller --- */
-.intro-banner .card img {
-    height: 550px;
+.services-grid .card,
+.team-grid .card {
+    flex-basis: 400px;
+}
+
+.services-grid .card img,
+.team-grid .card img {
+    height: 400px;
     object-position: center;
 }
 
-/* --- Services Page (`services.html`) Özel Stiller --- */
-.services-grid .card {
-    max-width: 450px;
+.intro-banner {
+    display: flex;
+    margin-bottom: 2rem;
 }
 
-.services-grid .card img {
-    height: 220px;
+.intro-banner .card img {
+    height: 600px;
+    object-position: center;
+}
+
+.info-cards {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
 }
