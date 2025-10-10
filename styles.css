@@ -1,4 +1,4 @@
-/*1. Genel Stiller ve Reset*/
+/*1. CORE & TYPOGRAPHY*/
 * {
     box-sizing: border-box;
     margin: 0;
@@ -24,7 +24,7 @@ h2 {
     color: #1B5E20;
 }
 
-/*2. Ana Layout Bileşenleri (Header, Nav, Footer)*/
+/*2. LAYOUT COMPONENTS (Header, Nav, Footer)*/
 header > img {
     max-width: 200px;
     height: auto;
@@ -72,9 +72,7 @@ footer img {
     height: auto;
 }
 
-/*3. Genel Bileşenler (Components)*/
-
-/* --- Kart Bileşeni --- */
+/*3. REUSABLE COMPONENTS*/
 .card {
     flex: 1 1 300px;
     padding: 1.5rem;
@@ -100,11 +98,27 @@ footer img {
     text-align: left;
 }
 
+.cta-button {
+    background-color: #1B5E20;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
 
-/*4. Sayfa Özelinde Stiller ve Layout'lar*/
+.cta-button:hover {
+    background-color: #FF8C00;
+}
+
+/*4. PAGE-SPECIFIC STYLES & LAYOUTS*/
 
 .services-intro,
-.about-intro {
+.about-intro,
+.contact-intro {
     display: flex;
     justify-content: center;
     text-align: center;
@@ -112,16 +126,31 @@ footer img {
     margin-bottom: 2rem;
 }
 
-/* --- Kart Gridleri (Services & About Us) --- */
+.info-cards,
 .services-grid,
-.team-grid {
+.team-grid,
+.contact-grid {
     display: flex;
     flex-wrap: wrap;
     gap: 2rem;
+}
+
+.services-grid,
+.team-grid {
     justify-content: center;
     max-width: 950px;
     margin-left: auto;
     margin-right: auto;
+}
+
+.intro-banner {
+    display: flex;
+    margin-bottom: 2rem;
+}
+
+.intro-banner .card img {
+    height: 600px;
+    object-position: center;
 }
 
 .services-grid .card,
@@ -135,18 +164,30 @@ footer img {
     object-position: center;
 }
 
-.intro-banner {
-    display: flex;
-    margin-bottom: 2rem;
+.contact-form {
+    flex-grow: 2;
+    text-align: left;
 }
 
-.intro-banner .card img {
-    height: 600px;
-    object-position: center;
+.contact-info {
+    flex-grow: 1;
 }
 
-.info-cards {
-    display: flex;
-    gap: 2rem;
-    flex-wrap: wrap;
+.form-row {
+    margin-bottom: 1rem;
+}
+
+.form-row label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-row input,
+.form-row textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: 'Roboto', sans-serif;
 }
